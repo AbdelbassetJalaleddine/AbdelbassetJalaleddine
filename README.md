@@ -28,10 +28,10 @@ Beyond shipping apps, I've authored a **custom ExoPlayer library**, a **company-
 
 | App | Platform | Downloads | Tech Stack |
 |---|---|---|---|
-| **NoorPlay** | Android | 5,000,000+ | Kotlin · Jetpack Compose · MVVM · Hilt |
-| **SABC+** | Android | 1,000,000+ | Kotlin · Jetpack Compose · MVVM · Hilt |
+| **NoorPlay** | Android TV | 5,000,000+ | Kotlin · Jetpack Compose · MVVM · Hilt |
+| **SABC+** | Android TV | 1,000,000+ | Kotlin · Jetpack Compose · MVVM · Hilt |
 | **Awaan** | Android | 500,000+ | Kotlin · MVVM · ExoPlayer |
-| **51 Kuwait TV** | Android | 100,000+ | Kotlin · Jetpack Compose · Hilt |
+| **51 Kuwait TV** | Android TV | 100,000+ | Kotlin · Jetpack Compose · Hilt |
 | **Freevision Play** | Android & Android TV | 10,000+ | Kotlin · MVVM · ExoPlayer |
 | **Samuh** | Android | 10,000+ | Kotlin · MVVM |
 | **NowTV** | Android | 1,000+ | Kotlin · MVVM |
