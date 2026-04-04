@@ -20,7 +20,7 @@ Beyond shipping apps, I've authored a **custom ExoPlayer library**, a **company-
 
 - 🏗️ I build **end-to-end** — from blank canvas to the Play Store
 - 📺 Deep expertise in **video streaming**, DRM, and media playback
-- 🇨🇦 Based in Canada · Open Work Permit · Available for new opportunities
+- 🇨🇦 Canada Open Work Permit · Available for new opportunities
 
 ---
 
