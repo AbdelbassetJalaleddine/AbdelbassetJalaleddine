@@ -74,12 +74,13 @@ Beyond shipping apps, I've authored a **custom ExoPlayer library**, a **company-
 ---
 
 ## 📊 GitHub Stats
-
+ 
 <div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AbdelbassetJalaleddine&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AbdelbassetJalaleddine&layout=compact&theme=tokyonight&hide_border=true)
-
+ 
+[![GitHub Streak](https://streak-stats.demolab.com?user=AbdelbassetJalaleddine&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+ 
+[![trophy](https://github-profile-trophy.vercel.app/?username=AbdelbassetJalaleddine&theme=tokyonight&no-frame=true&row=1&column=6)](https://github.com/ryo-ma/github-profile-trophy)
+ 
 </div>
 
 ---
