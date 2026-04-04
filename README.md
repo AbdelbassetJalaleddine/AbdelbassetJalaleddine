@@ -104,6 +104,4 @@ Beyond shipping apps, I've authored a **custom ExoPlayer library**, a **company-
 
 *"I don't inherit codebases — I build them."*
 
-⭐ **If you find my work useful, consider starring a repo!**
-
 </div>
